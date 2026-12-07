@@ -1,0 +1,41 @@
+TC ID,Module,Test Scenario,Expected Result,Priority
+TC_001,Login,Valid login,Inventory page should appear,High
+TC_002,Login,Invalid username,Error message should appear,High
+TC_003,Login,Invalid password,Error message should appear,High
+TC_004,Login,Empty login fields,Username required message should appear,High
+TC_005,Login,Locked out user,Locked out error should appear,High
+TC_006,Product Listing,Inventory products,Products should be displayed,High
+TC_007,Product Listing,Product names,Names should be visible,Medium
+TC_008,Product Listing,Product prices,Prices should be visible,Medium
+TC_009,Sorting,Name A to Z,Products sorted ascending,Medium
+TC_010,Sorting,Name Z to A,Products sorted descending,Medium
+TC_011,Sorting,Price low to high,Prices sorted ascending,Medium
+TC_012,Product Details,Open product details,Product details should appear,Medium
+TC_013,Product Details,Return to inventory,Inventory page should appear,Medium
+TC_014,Cart,Add product,Cart badge should show one,High
+TC_015,Cart,Remove from inventory,Cart badge should clear,High
+TC_016,Cart,Product in cart,Added product should appear,High
+TC_017,Cart,Remove from cart,Cart should be empty,High
+TC_018,Checkout,Open checkout,Checkout information page should appear,High
+TC_019,Checkout,Valid checkout information,Overview page should appear,High
+TC_020,Checkout,Missing first name,Required field error should appear,High
+TC_021,Checkout,Missing postal code,Required field error should appear,High
+TC_022,Overview,Overview display,Overview should appear,High
+TC_023,Overview,Item total,Item total should be displayed,Medium
+TC_024,Overview,Finish button,Finish button should be available,High
+TC_025,Order,Complete order,Completion page should appear,High
+TC_026,Order,Confirmation message,Thank-you message should appear,High
+TC_027,Logout,Logout from menu,Login page should appear,High
+TC_028,Logout,Login page after logout,Login button should be visible,High
+TC_029,Reset,Reset app state,Cart should be cleared,Medium
+TC_030,Reset,Add button after reset,Add to Cart should appear,Medium
+TC_031,Navigation,Open cart,Cart page should appear,Medium
+TC_032,Navigation,Continue shopping,Inventory page should appear,Medium
+TC_033,UI,Application header,Logo should be visible,Low
+TC_034,UI,Cart icon,Cart icon should be visible,Low
+TC_035,Security,Inventory without login,User should be redirected to login,High
+TC_036,Security,Inventory after logout,User should be redirected to login,High
+TC_037,End to End,Purchase flow,Order should complete,High
+TC_038,End to End,Cart after order,Cart should be empty,Medium
+TC_039,User Types,Problem user login,User should reach inventory page,Low
+TC_040,User Types,Performance glitch user login,User should reach inventory page,Low
