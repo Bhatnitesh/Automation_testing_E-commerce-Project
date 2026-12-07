@@ -37,28 +37,6 @@ This project contains **40 test cases covering 15 different modules** to ensure 
 
 ---
 
-## 📂 Project Structure
-
-```text
-SauceDemo-Automation-Testing/
-│
-├── test_cases/
-│   └── test_saucedemo.py
-│
-├── reports/
-│   └── report.html
-│
-├── screenshots/
-│
-├── requirements.txt
-│
-├── README.md
-│
-└── .gitignore
-```
-
----
-
 ## 🧪 Test Case Coverage
 
 A total of **40 test cases** are included in this project across 15 modules.
@@ -241,7 +219,7 @@ Through this project, I gained practical knowledge of:
 
 ## 👨‍💻 Author
 
-**Name:** Your Name
+**Name:** nitesh bhat
 
 **Role:** Aspiring Software Tester | Automation Testing Learner
 
